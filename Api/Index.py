@@ -20,7 +20,7 @@ from pydantic import BaseModel, Field, HttpUrl
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 logger = logging.getLogger("smm_backend")
 
-app = (FASTAPI)
+app = FASTAPI()
 
 # ---------------------------------------------------------------------------
 # 1. ProxyRouter (Sticky Sessions + Health &amp; Cooldown Failover)
