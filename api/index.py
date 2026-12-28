@@ -21,6 +21,9 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(na
 logger = logging.getLogger("smm_backend")
 
 app = FASTAPI()
+@app.get("/")
+async def root():
+    return {"message":"Hello World"}
 
 # ---------------------------------------------------------------------------
 # 1. ProxyRouter (Sticky Sessions + Health &amp; Cooldown Failover)
